@@ -1,0 +1,26 @@
+{
+  "name": "gzgs-jwcli",
+  "version": "1.0.0",
+  "description": "广州工商学院教务系统 MCP 服务器 / 命令行工具：课表、成绩、加权平均分、考试安排、调课通知，可同步飞书日历",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "gzgs-jwcli": "jwcli.mjs"
+  },
+  "scripts": {
+    "mcp": "node mcp-server.mjs",
+    "cli": "node jwcli.mjs",
+    "smoke": "node mcp-smoke.mjs jw_status"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "jwcli",
+    "kingosoft",
+    "timetable"
+  ],
+  "license": "MIT"
+}
